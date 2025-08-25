@@ -1,0 +1,19 @@
+﻿@{
+    ViewData["Title"] = "Books Page";
+}
+
+@model List<BookViewModel>
+
+<div class="text-center">
+    <ul>
+        @foreach(var book in Model)
+        {
+            <li>
+                @book.Title (@book.Autor) - @book.Year
+            </li>
+        }
+    </ul>
+</div>
+<div class="text-center">
+    <a href="~/Book/AddForm">Add book</a>
+</div>
